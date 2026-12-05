@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "starter-review-signal",
+  "name": "스토어 리뷰 수신",
+  "version": "1.0.0",
+  "kind": "receiver",
+  "description": "연결한 서비스에서 들어오는 리뷰를 팀 운영함에 모읍니다.",
+  "tags": [
+    "리뷰",
+    "웹훅"
+  ],
+  "license": "CC0-1.0",
+  "compatibility": {
+    "os": [
+      "macos",
+      "windows",
+      "linux"
+    ],
+    "architectures": [],
+    "minVersion": "0.1.31",
+    "maxVersion": "",
+    "providers": [],
+    "requirements": []
+  },
+  "payload": {
+    "mode": "webhook",
+    "kind": "social",
+    "title": "새 스토어 리뷰"
+  }
+}
